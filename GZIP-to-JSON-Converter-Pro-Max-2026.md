@@ -1,6 +1,4 @@
-# GZIP to JSON Converter Pro Max 2026
-
-> Người tạo: **Nguyễn Gia Anh Tuấn** · MIT License (2025)
+## Người tạo: **Nguyễn Gia Anh Tuấn** · MIT License (2025)
 
 Trải nghiệm ngay: https://neslep.github.io/GZip-Decompress-Pro-Max-2026
 
