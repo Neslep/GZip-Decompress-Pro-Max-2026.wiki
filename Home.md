@@ -37,7 +37,3 @@ Trải nghiệm ngay: https://neslep.github.io/GZip-Decompress-Pro-Max-2026
 ## Câu hỏi nhanh
 - **Có cần cài gì không?** Không. Mở trang là dùng.
 - **Payload không phải JSON thì sao?** Tool sẽ hiển thị dạng text để bạn vẫn đọc được.
-
-## Giấy phép & tác giả
-- License: MIT (xem file `LICENSE`).
-- Tác giả: **Nguyễn Gia Anh Tuấn**.# 
